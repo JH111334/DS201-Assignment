@@ -1,0 +1,14 @@
+{
+  "model": "gru",
+  "label_key": "topic",
+  "n_layer": 5,
+  "hidden_size": 256,
+  "train_count": 11426,
+  "dev_count": 1583,
+  "test_count": 3166,
+  "epochs": 9,
+  "best_epoch": 4,
+  "dev_f1": 0.7571836287561088,
+  "test_f1_macro": 0.742341790813578,
+  "device": "cuda"
+}

@@ -1,0 +1,14 @@
+{
+  "model": "lstm",
+  "label_key": "topic",
+  "n_layer": 5,
+  "hidden_size": 256,
+  "train_count": 11426,
+  "dev_count": 1583,
+  "test_count": 3166,
+  "epochs": 14,
+  "best_epoch": 9,
+  "dev_f1": 0.7555257837370479,
+  "test_f1_macro": 0.7505623952833852,
+  "device": "cuda"
+}

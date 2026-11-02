@@ -1,0 +1,16 @@
+{
+  "model": "bilstm",
+  "n_layer": 5,
+  "hidden_size": 256,
+  "bidirectional": true,
+  "train_count": 5027,
+  "dev_count": 2000,
+  "test_count": 3000,
+  "epochs": 13,
+  "best_epoch": 8,
+  "dev_f1": 0.8833970507919169,
+  "test_precision": 0.8922540873760386,
+  "test_recall": 0.8510438858116744,
+  "test_f1_entity": 0.8711618981158409,
+  "device": "cuda"
+}
