@@ -1,8 +1,8 @@
 [BTTH1](BTTH1/24520735-HoangNguyenMinhKhang.ipynb), MLP 1 lớp và 3 lớp trên MNIST, SGD, đánh giá bốn độ đo và từng chữ số
 
-[BTTH2](BTTH2/24520735-HoangNguyenMinhKhang.ipynb), LeNet trên MNIST, GoogLeNet, ResNet18 và pretrained ResNet50 trên VinaFood21
+[BTTH2](BTTH2/assignments.ipynb), LeNet trên MNIST, GoogLeNet, ResNet18 và pretrained ResNet50 trên VinaFood21
 
-[BTTH3](BTTH3/24520735-HoangNguyenMinhKhang.ipynb), LSTM và GRU phân loại topic trên UIT-VSFC, BiLSTM gán nhãn PhoNER
+[BTTH3](BTTH3/assignments.ipynb), LSTM và GRU phân loại topic trên UIT-VSFC, BiLSTM gán nhãn PhoNER
 
 [Tải checkpoint và ZIP nộp BTTH1](https://github.com/JH111334/DL-ASSIGNMENT/releases/tag/labs-2026-11-03), giải nén checkpoint vào thư mục repo, file SHA256SUMS đối chiếu từng gói
 
