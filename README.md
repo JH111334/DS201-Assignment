@@ -1,12 +1,16 @@
-[BTTH1](BTTH1/24520735-HoangNguyenMinhKhang.ipynb), MLP 1 lớp và 3 lớp trên MNIST, SGD, đánh giá bốn độ đo và từng chữ số
+# DS201-Assignment
 
-[BTTH2](BTTH2/assignments.ipynb), LeNet trên MNIST, GoogLeNet, ResNet18 và pretrained ResNet50 trên VinaFood21
+Bài thực hành Deep Learning của Hoàng Nguyễn Minh Khang (24520735).
 
-[BTTH3](BTTH3/assignments.ipynb), LSTM và GRU phân loại topic trên UIT-VSFC, BiLSTM gán nhãn PhoNER
+| Bài | Notebook bài làm | Đề bài và kết quả |
+| --- | --- | --- |
+| BTTH1 | [MLP trên MNIST](BTTH1/24520735-HoangNguyenMinhKhang.ipynb) | [Biểu đồ](BTTH1/%C4%90%E1%BB%81%20b%C3%A0i/Results) |
+| BTTH2 | [LeNet, GoogLeNet và ResNet](BTTH2/24520735-HoangNguyenMinhKhang.ipynb) | [Đề bài](BTTH2/%C4%90%E1%BB%81%20b%C3%A0i/assignments.ipynb) · [Kết quả](BTTH2/%C4%90%E1%BB%81%20b%C3%A0i/Results) |
+| BTTH3 | [LSTM, GRU và BiLSTM](BTTH3/24520735-HoangNguyenMinhKhang.ipynb) | [Đề bài](BTTH3/%C4%90%E1%BB%81%20b%C3%A0i/assignments.ipynb) · [Kết quả](BTTH3/%C4%90%E1%BB%81%20b%C3%A0i/Results) |
 
-[Tải checkpoint và ZIP nộp BTTH1](https://github.com/JH111334/DL-ASSIGNMENT/releases/tag/labs-2026-11-03), giải nén checkpoint vào thư mục repo, file SHA256SUMS đối chiếu từng gói
+## Chạy notebook
 
-Các file mẫu LeNet, bộ đọc MNIST, LSTM, bộ đọc UIT-VSFC và hai file assignment được giữ nguyên, notebook dùng validation tách từ train để chọn checkpoint
+Cài thư viện từ [requirements.in](requirements.in) bằng `python -m pip install -r requirements.in`. Mở notebook trong thư mục BTTH tương ứng. Tải checkpoint từ [GitHub Releases](https://github.com/JH111334/DS201-Assignment/releases/tag/labs-2026-11-03) và giải nén tại thư mục gốc của repo.
 
 Đặt dữ liệu theo các đường dẫn
 
@@ -23,6 +27,8 @@ BTTH3/datasets/PhoNER/test.json
 ```
 
 [VinaFood21](https://drive.google.com/file/d/1UpZOf0XlwvB4rKpyZ35iwTA8oWHqDBbR/view), [UIT-VSFC](https://drive.google.com/drive/folders/1rdcXNGt_3-QUvV8EtSvVsLMVeHmk6Yqk) và [PhoNER word-level JSONL](https://github.com/VinAIResearch/PhoNER_COVID19/tree/9af190aa76adcfad0a2d14fab9bcab2b252c9c2e/data/word), đổi tên ba file PhoNER thành train.json, dev.json và test.json
+
+## Nguồn và điều kiện sử dụng
 
 PhoNER, Truong, Dao và Nguyen, [COVID-19 Named Entity Recognition for Vietnamese, NAACL 2021](https://aclanthology.org/2021.naacl-main.173/)
 

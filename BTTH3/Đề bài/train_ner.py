@@ -32,7 +32,7 @@ def run_ner():
     np.random.seed(42)
     torch.manual_seed(42)
     torch.set_num_threads(4)
-    result_dir = Path("Results")
+    result_dir = Path(__file__).resolve().parent / "Results"
     result_dir.mkdir(exist_ok=True)
     Path("checkpoints").mkdir(exist_ok=True)
     vocab = NerVocab("datasets/PhoNER/train.json")

@@ -1,8 +1,0 @@
-MLP 1 lớp | Nhãn thật: 7 | Dự đoán: 7
-Xác suất: [0. 0. 0. 0. 0. 0. 0. 1. 0. 0.]
-MLP 3 lớp | Nhãn thật: 7 | Dự đoán: 7
-Xác suất: [0. 0. 0. 0. 0. 0. 0. 1. 0. 0.]
-Mô hình | Accuracy | Precision | Recall | F1 macro
-1 lớp   | 0.9201 | 0.9191 | 0.9193 | 0.9189
-3 lớp   | 0.9810 | 0.9810 | 0.9808 | 0.9809
-Chênh lệch F1 macro (3 lớp − 1 lớp): +0.0620
