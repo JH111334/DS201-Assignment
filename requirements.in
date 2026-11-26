@@ -10,3 +10,5 @@ seqeval==1.2.2
 idx2numpy==1.2.3
 gdown==6.5.1
 notebook
+rouge-score==0.1.2
+sacrebleu==2.6.0
